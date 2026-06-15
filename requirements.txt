@@ -1,0 +1,12 @@
+smartapi-python==1.3.4
+flask==3.0.0
+flask-socketio==5.3.6
+pyotp==2.9.0
+yfinance==0.2.36
+pandas==2.1.4
+numpy==1.26.2
+requests==2.31.0
+python-dotenv==1.0.0
+eventlet==0.35.1
+websocket-client==1.7.0
+loguru==0.7.2
